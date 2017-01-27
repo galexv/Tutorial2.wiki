@@ -4,7 +4,7 @@ This exercise is about creating a simple Markov chain Monte Carlo (MC) program t
 
 The exercise code is in `step4_pi/` subdirectory in your cloned tutorials directory.
 
-The idea is to generate a Markov chain with steps always accepted within a unit square, and always rejected otherwise. We want to find the mean value of the objective function that is always 1 inside the circle inscribed in the square, and always 0 outside it (see [the picture](https://github.com/galexv/ALPSCore_Tutorial2/blob/shortened/talk/square-circle.svg)). The mean value should approach _π/4_. In the program, we will multiply it by 4 to get _π_.
+The idea is to generate a Markov chain with steps always accepted within a unit square, and always rejected otherwise. We want to find the mean value of the objective function that is always _1_ inside the circle inscribed in the square, and always _0_ outside it (see [the picture](https://github.com/galexv/ALPSCore_Tutorial2/blob/shortened/talk/square-circle.svg)). The mean value should approach _π/4_. In the program, we will multiply it by 4 to get _π_.
 
 1. Look at the [code](https://github.com/galexv/ALPSCore_Tutorial2/tree/shortened/step4_pi).
       
