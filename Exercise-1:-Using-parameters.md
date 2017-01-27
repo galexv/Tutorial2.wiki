@@ -2,7 +2,7 @@
 
 This exercise is about linking to ALPSCore library and using `alps::params` objects.
 
-The exercise code is at `step2_params/` in your cloned tutorials directory.
+The exercise code is in `step2_params/` subdirectory in your cloned tutorials directory.
 
 1. Look at the [code](https://github.com/galexv/ALPSCore_Tutorial2/tree/master/step2_params)
    * [CMakeLists.txt](https://github.com/galexv/ALPSCore_Tutorial2/tree/master/step2_params/CMakeLists.txt)
