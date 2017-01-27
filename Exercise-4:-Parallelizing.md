@@ -4,6 +4,9 @@ This exercise is about parallelizing [[our MC calculation|Exercise 3: Running an
 
 The idea is to run multiple parallel Markov chains using MPI.
 
+The exercise code is in `step6_pi_mpi/` subdirectory in your cloned tutorials directory.
+
+
 1. Look at the [code](https://github.com/galexv/ALPSCore_Tutorial2/tree/shortened/step6_pi_mpi).
       
    The code is split into several files:
