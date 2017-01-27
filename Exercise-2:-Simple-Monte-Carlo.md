@@ -6,7 +6,17 @@ The exercise code is in `step4_pi/` subdirectory in your cloned tutorials direct
 
 The idea is to generate a Markov chain with steps always accepted within a unit square, and always rejected otherwise. We want to find the mean value of the objective function that is always _1_ inside the circle inscribed in the square, and always _0_ outside it (see [the picture](https://github.com/galexv/ALPSCore_Tutorial2/blob/shortened/talk/square-circle.svg)). The mean value should approach _π/4_. In the program, we will multiply it by 4 to get _π_.
 
-1. Look at the [code](https://github.com/galexv/ALPSCore_Tutorial2/tree/shortened/step4_pi).
+In a Monte Carlo simulation, you have a problem of collecting measurement that have significant autocorrelation, and then do operations on them with the correct propagation of error bars. To simplify this task, ALPSCore provides _accumulators_. There are several of them:
+
+1. Mean only (cheapest, least useful): `MeanAccumulator<double>`
+1. No binning  (cheap, no autocorrelation info): `NoBinningAccumulator<double>`
+1. Full binning (most expensive, autocorrelation, error propagation): `FullBinningAccumulator<double>`
+1. Log binning (less memory demanding, no error propagation): `LogBinningAccumulator<double>`
+
+(You can replace `<double>` with `<float>` or with a vector, `< std::vector<double> >` or `< std::vector<float> >`, for vector observables.)
+
+
+Look at the [code](https://github.com/galexv/ALPSCore_Tutorial2/tree/shortened/step4_pi).
       
    The code is split into several files:
    * [CMakeLists.txt](https://github.com/galexv/ALPSCore_Tutorial2/tree/shortened/step4_pi/CMakeLists.txt)
