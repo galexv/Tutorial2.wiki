@@ -2,7 +2,7 @@
 
 This exercise is about creating a simple Markov chain Monte Carlo (MC) program to calculate _π_ .
 
-The idea is to generate a Markov chain with steps always accepted within a unit square, and always rejected otherwise. We want to find the mean value of the objective function that is always 1 inside the circle inscribed in the square, and always 0 outside it (see [the picture](https://github.com/galexv/ALPSCore_Tutorial2/blob/shortened/talk/square-circle.svg)). The mean value should approach _π/4_.
+The idea is to generate a Markov chain with steps always accepted within a unit square, and always rejected otherwise. We want to find the mean value of the objective function that is always 1 inside the circle inscribed in the square, and always 0 outside it (see [the picture](https://github.com/galexv/ALPSCore_Tutorial2/blob/shortened/talk/square-circle.svg)). The mean value should approach _π/4_. In the program, we will multiply it by 4 to get _π_.
 
 1. Look at the [code](https://github.com/galexv/ALPSCore_Tutorial2/tree/shortened/step4_pi).
       
@@ -10,7 +10,12 @@ The idea is to generate a Markov chain with steps always accepted within a unit 
    * [CMakeLists.txt](https://github.com/galexv/ALPSCore_Tutorial2/tree/shortened/step4_pi/CMakeLists.txt)
    * Main program [main.cpp](https://github.com/galexv/ALPSCore_Tutorial2/tree/shortened/step4_pi/main.cpp)
    * Header file, declaring our simulation class [simulation.hpp] (https://github.com/galexv/ALPSCore_Tutorial2/blob/shortened/step4_pi/simulation.hpp)
-   * The simulation code  [simulation.cpp]((https://github.com/galexv/ALPSCore_Tutorial2/blob/shortened/step4_pi/simulation.cpp)
+   * The simulation code  [simulation.cpp](https://github.com/galexv/ALPSCore_Tutorial2/blob/shortened/step4_pi/simulation.cpp)
+
+[ **TODO** : code description ]
+
+## Hands-on part
+
 1. Build the code:
    
    ```bash
@@ -19,15 +24,12 @@ The idea is to generate a Markov chain with steps always accepted within a unit 
    $ cmake ..
    $ make 
    ```
-1. Run the code (https://github.com/galexv/ALPSCore_Tutorial2/blob/master/step2_params/params.ini)):
+1. Run the code:
 
   ```bash
    $ ./alpsdemo
    $ ./alpsdemo --help
    ```
-
-## Hands-on part
-
 1. Play with the different time limits:
 
    ```bash
@@ -43,9 +45,7 @@ The idea is to generate a Markov chain with steps always accepted within a unit 
    ```
 
 1. Replace `FullBinningAccumulator` to `NoBinningAccumulator`. Observe a compilation error. Fix it.
-
 1. Run with low or high step length and see the underestimated error bars.
-
 1. (_Optional, extra credit_) Add measurements using different accumulators: `MeanAccumulator`, `NoBinningAccumulator`, `LogBinningAccumulator`, `FullBinningAccumulator`; compare the results.
 
 ([Solution](https://github.com/galexv/ALPSCore_Tutorial2/blob/shortened/X_solutions/exercise07_item4/solution.diff))
