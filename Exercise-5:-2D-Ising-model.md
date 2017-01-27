@@ -2,6 +2,8 @@
 
 This exercise is about looking at a (more or less) "real world" physics simulation code.
 
+The exercise code is in `step7_ising/` subdirectory in your cloned tutorials directory.
+
 1. Look at the [code](https://github.com/galexv/ALPSCore_Tutorial2/tree/shortened/step7_ising).
       
    The code is split into several files:
