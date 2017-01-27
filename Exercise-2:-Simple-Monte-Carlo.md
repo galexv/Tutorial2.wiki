@@ -26,6 +26,14 @@ Look at the [code](https://github.com/galexv/ALPSCore_Tutorial2/tree/shortened/s
 
 [ **TODO** : code description ]
 
+1. The [simulation class `MySimulation`](https://github.com/galexv/ALPSCore_Tutorial2/blob/shortened/step4_pi/simulation.hpp#L6) in `simulation.hpp`: must inherit from `alps::mcbase`
+1. [These 4 methods](https://github.com/galexv/ALPSCore_Tutorial2/blob/shortened/step4_pi/simulation.hpp#L25) must be defined: `update()`, `measure()`, `fraction_completed()`, and a static `define_parameters(parameters_type&)`.
+1. The simulation itself is defined in `simulation.cpp`. First, problem-specific methods: [`is_inside_area()`](https://github.com/galexv/ALPSCore_Tutorial2/blob/shortened/step4_pi/simulation.cpp#L4) to govern acceptance/rejection, [`objective_function()`](https://github.com/galexv/ALPSCore_Tutorial2/blob/shortened/step4_pi/simulation.cpp#L10) to count hits.
+1. [Constructor](https://github.com/galexv/ALPSCore_Tutorial2/blob/shortened/step4_pi/simulation.cpp#L16) reads and saves simulation parameters.
+1. [`update()`](https://github.com/galexv/ALPSCore_Tutorial2/blob/shortened/step4_pi/simulation.cpp#L28) does Monte Carlo steps.
+1. [`measure()`](https://github.com/galexv/ALPSCore_Tutorial2/blob/shortened/step4_pi/simulation.cpp#L47) updates observables
+1. [`define_parameters()`](https://github.com/galexv/ALPSCore_Tutorial2/blob/shortened/step4_pi/simulation.cpp#L60) is needed to define a simulation-specific parameters.
+
 ## Hands-on part
 
 1. Build the code:
