@@ -30,3 +30,4 @@ This exercise is about linking to ALPSCore library and using `alps::params` obje
 1. Change the program to make `--loud` parameter an integer,
 with value `0` meaning "be quiet".
 
+([Solution](https://github.com/galexv/ALPSCore_Tutorial2/blob/master/X_solutions/exercise05_item3/solution.diff))
