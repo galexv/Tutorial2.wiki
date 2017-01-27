@@ -12,7 +12,16 @@ The idea is to run multiple parallel Markov chains using MPI.
    * Header file, declaring our simulation class [simulation.hpp] (https://github.com/galexv/ALPSCore_Tutorial2/blob/shortened/step6_pi_mpi/simulation.hpp)
    * The simulation code  [simulation.cpp](https://github.com/galexv/ALPSCore_Tutorial2/blob/shortened/step6_pi_mpi/simulation.cpp)
 
-1. Have a look at the [differences that we added to parallelize](https://github.com/galexv/ALPSCore_Tutorial2/blob/shortened/talk/diffs/diff_5_6.diff). Note that the only changed file is `main.cpp`!
+1. Have a look at the [differences that we added to parallelize](https://github.com/galexv/ALPSCore_Tutorial2/blob/shortened/talk/diffs/diff_5_6.diff).
+
+   * [Using a simulation class adapter](https://github.com/galexv/ALPSCore_Tutorial2/blob/shortened/talk/diffs/diff_5_6.diff#L15)
+   * [Initialized MPI environment](https://github.com/galexv/ALPSCore_Tutorial2/blob/shortened/talk/diffs/diff_5_6.diff#L17)
+   * [Used "parallel constructor" for parameters](https://github.com/galexv/ALPSCore_Tutorial2/blob/shortened/talk/diffs/diff_5_6.diff#L26)
+   * [Used parallel constructor for the simulation](https://github.com/galexv/ALPSCore_Tutorial2/blob/shortened/talk/diffs/diff_5_6.diff#L37)
+   * [Every parallel process has its own checkpoint file](https://github.com/galexv/ALPSCore_Tutorial2/blob/shortened/talk/diffs/diff_5_6.diff#L41)
+   * [Use results and print only from master](https://github.com/galexv/ALPSCore_Tutorial2/blob/shortened/talk/diffs/diff_5_6.diff#L41)
+
+   Note that the only changed file is `main.cpp`!
 
 ## Hands-on part
 
