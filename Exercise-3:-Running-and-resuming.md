@@ -4,6 +4,8 @@ This exercise is about checkpointing [[our MC calculation|Exercise 2: Simple Mon
 
 The idea is to save the simulation results in an HDF5 file at the end of a simulation, and be able to restore the results and continue the simulation later.
 
+The exercise code is in `step5_pi_checkpoint/` subdirectory in your cloned tutorials directory.
+
 1. Look at the [code](https://github.com/galexv/ALPSCore_Tutorial2/tree/shortened/step5_pi_checkpoint).
       
    The code is split into several files:
