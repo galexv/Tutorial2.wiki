@@ -10,7 +10,7 @@ The idea is to save the simulation results in an HDF5 file at the end of a simul
    * [CMakeLists.txt](https://github.com/galexv/ALPSCore_Tutorial2/tree/shortened/step5_pi_checkpoint/CMakeLists.txt)
    * Main program [main.cpp](https://github.com/galexv/ALPSCore_Tutorial2/tree/shortened/step5_pi_checkpoint/main.cpp)
    * Header file, declaring our simulation class [simulation.hpp] (https://github.com/galexv/ALPSCore_Tutorial2/blob/shortened/step5_pi_checkpoint/simulation.hpp)
-   * The simulation code  [simulation.cpp]((https://github.com/galexv/ALPSCore_Tutorial2/blob/shortened/step5_pi_checkpoint/simulation.cpp)
+   * The simulation code  [simulation.cpp](https://github.com/galexv/ALPSCore_Tutorial2/blob/shortened/step5_pi_checkpoint/simulation.cpp)
 
 1. Have a look at the [differences that we added to have checkpoints](https://github.com/galexv/ALPSCore_Tutorial2/blob/shortened/talk/diffs/diff_4_5.diff):
 
