@@ -29,8 +29,8 @@ The idea is to run multiple parallel Markov chains using MPI.
   ```bash
    $ ./alpsdemo
    $ ./alpsdemo --help
-   $ time -p mpiexec -n 1 ./alpsdemo --step 1 --timelimit 5
-   $ time -p mpiexec -n 2 ./alpsdemo --step 1 --timelimit 5
+   $ time -p mpiexec -n 1 ./alpsdemo --step=1 --timelimit=5
+   $ time -p mpiexec -n 2 ./alpsdemo --step=1 --timelimit=5
    ```
    and compare user and wall-clock times. Also compare the number of MC steps.
 
